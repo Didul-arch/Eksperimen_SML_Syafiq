@@ -8,6 +8,9 @@ on:
       - 'titanic_raw/**'
       - 'preprocessing/**'
 
+permissions:
+  contents: write
+
 jobs:
   run-preprocessing:
     runs-on: ubuntu-latest
