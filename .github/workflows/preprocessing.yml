@@ -1,12 +1,14 @@
 name: Preprocessing Workflow
 
 on:
+  workflow_dispatch:
   push:
     branches:
       - main
     paths:
       - 'titanic_raw/**'
       - 'preprocessing/**'
+      - '.github/workflows/**'
 
 permissions:
   contents: write
